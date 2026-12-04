@@ -625,7 +625,16 @@ capture</a>.</p>
 <h2 id="about">About</h2>
 <p>The Kyllene version, the Hermes versions this release was tested with (and the oldest one it supports) next to the
 Hermes you have, and <strong>Check for updates</strong>. Kyllene checks by itself shortly after start and once a day; a new
-version opens a window with <em>What's new</em> and <strong>Update and restart</strong>. A build from source code does not update itself.</p>
+version opens a window with <em>What's new</em> and <strong>Update and restart</strong>. When your Hermes is older than the one the new
+version was tested with, the window offers <strong>Update Hermes and Kyllene</strong> instead: it runs the Hermes update (this
+restarts the gateway, so running conversations and agents are interrupted) and then installs Kyllene. <strong>Only
+Kyllene</strong> stays available while your Hermes is new enough for it; when it is older than the oldest Hermes the new
+version supports, Kyllene can only be updated together with Hermes. <code>hermes update</code> always brings the newest stable
+Hermes, so you may end up a little above the tested version; Kyllene then checks itself as after any Hermes update.
+On Windows Kyllene closes for this: Hermes cannot be updated while Kyllene runs. A small script then updates
+Hermes, Windows asks for the administrator's OK, the new Kyllene installs and starts by itself (a few minutes). If
+a step fails, the next start says so in the bell; the details are in <code>%LOCALAPPDATA%\kyllene\handoff.log</code>.
+A build from source code does not update itself.</p>
 <h2 id="the-status-bar">The status bar</h2>
 <p>The strip at the bottom of the window holds quick switches that are not in Settings:</p>
 <div class="tbl"><table>
